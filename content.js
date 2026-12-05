@@ -118,14 +118,6 @@ window.SITE_CONTENT = {
     "case_z-level.20": { en: "Walkthrough sheet · mobile view included", ar: "ورقة لقطات للمنصة · فيها عرض للموبايل" },
     "case_z-level.21": { en: "The project files include the full product screens and a walkthrough sheet with a mobile view.", ar: "ملفات المشروع فيها شاشات المنصة وورقة لقطات بتعرض نسخة الموبايل." },
 
-    /* ---- Case study: Samples ---- */
-    "case_samples.1": { en: "Samples · not a client project", ar: "نماذج · مش مشروع عميل" },
-    "case_samples.2": { en: "Simple page ideas", ar: "أفكار صفحات بسيطة" },
-    "case_samples.3": { en: "A few visual directions for local shops, cafes, and services. These are sample layouts, not work for a named client.", ar: "أفكار شكلية للمحلات والكافيهات والخدمات المحلية. دي نماذج تصميم، مش شغل لعميل باسم محدد." },
-    "case_samples.4": { en: "Show your offer", ar: "وضّح عرضك" },
-    "case_samples.5": { en: "Make ordering easy", ar: "سهّل الطلب" },
-    "case_samples.6": { en: "Put key details first", ar: "قدّم المعلومات المهمة" },
-
     /* ---- Case study: Dental clinic sample ---- */
     "case_dental.1": { en: "Website sample · not a real clinic", ar: "نموذج موقع · مش عيادة حقيقية" },
     "case_dental.2": { en: "Sample: dental clinic", ar: "نموذج تجريبي — عيادة أسنان" },
@@ -241,13 +233,6 @@ window.SITE_CONTENT = {
       image: 'public/assets/zlevel-dashboard-en.jpg',
       alt: 'Z-Level learning dashboard',
       link: '#z-level',
-    },
-    {
-      title: { en: 'Sample designs', ar: 'نماذج تصميم' },
-      sub: { en: 'Ideas for local shops and services', ar: 'أفكار للمحلات والخدمات المحلية' },
-      cta: { en: 'Open samples ↗', ar: 'افتح النماذج ↗' },
-      mock: true,
-      link: '#samples',
     },
     {
       title: { en: 'Sample: dental clinic', ar: 'نموذج تجريبي — عيادة أسنان' },
