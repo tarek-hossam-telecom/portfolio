@@ -41,7 +41,6 @@ window.SITE_CONTENT = {
     "home.4": { en: "Simple websites and online shops, made for phones.", ar: "مواقع ومتاجر أونلاين بسيطة، متظبطة للموبايل." },
     "home.5": { en: "Tell me about your business", ar: "احكيلي عن شغلك" },
     "home.6": { en: "Clear pages. Easy ordering. No extra fuss.", ar: "صفحات واضحة، وطلب أسهل، من غير تعقيد." },
-    "home.7": { en: "Online shop", ar: "متجر أونلاين" },
     "home.8": { en: "A good website should do more", ar: "الموقع الكويس لازم يعمل أكتر" },
     "home.9": { en: "More than a nice look.", ar: "مش مجرد شكل حلو." },
     "home.10": { en: "Help people order", ar: "يسهّل الطلب" },
@@ -62,39 +61,6 @@ window.SITE_CONTENT = {
     "work.1": { en: "Work", ar: "الشغل" },
     "work.2": { en: "Projects and samples", ar: "مشاريع ونماذج" },
     "work.3": { en: "Choose a card to see the details.", ar: "اختار كارت عشان تشوف التفاصيل." },
-
-    /* ---- Case study: Amazo ---- */
-    "case_amazo.1": { en: "Case study · delivery and online shop", ar: "دراسة حالة · توصيل ومتجر أونلاين" },
-    "case_amazo.2": { en: "— delivery shop", ar: "— متجر توصيل" },
-    "case_amazo.3": { en: "A local delivery service in Kafr El-Dawwar.", ar: "خدمة توصيل محلية في كفر الدوار." },
-    "case_amazo.4": { en: "A Facebook page and WhatsApp were the only channels — and orders got lost.", ar: "كان فيسبوك وواتساب بس، والأوردرات كانت بتتوه." },
-    "case_amazo.5": { en: "Built and delivered in 6 hours.", ar: "اتعمل واتسلّم في ٦ ساعات." },
-    "case_amazo.6": { en: "The shop needed one place to take orders from different markets and areas. I built area selection, partner market pages, offers, a cart, order numbers, cash on delivery, order tracking, driver sign-up, and an admin panel. The system uses a real database and server, with separate access for customers, drivers, and admins.", ar: "كان محتاج مكان واحد يستقبل طلبات من ماركتات ومناطق مختلفة. عملت اختيار المنطقة، وصفحات الماركتات، والعروض، والسلة، وأرقام الطلبات، والدفع عند الاستلام، وتتبع الطلب، وتسجيل المناديب، ولوحة إدارة. النظام بقاعدة بيانات وسيرفر، وكل من العميل والمندوب والأدمن ليه صلاحياته." },
-    "case_amazo.7": { en: "Choose an area", ar: "اختيار المنطقة" },
-    "case_amazo.8": { en: "Customers see markets and offers for their area.", ar: "العميل بيشوف الماركتات والعروض المتاحة في منطقته." },
-    "case_amazo.9": { en: "Partner markets", ar: "الماركتات الشريكة" },
-    "case_amazo.10": { en: "Each market has its own page, hours, products, and prices.", ar: "كل ماركت ليه صفحة ومواعيد ومنتجات وأسعار." },
-    "case_amazo.11": { en: "Offers", ar: "العروض" },
-    "case_amazo.12": { en: "Discounts show the price and the amount saved.", ar: "الخصم بيوضح السعر وقيمة التوفير." },
-    "case_amazo.13": { en: "Cart and order", ar: "السلة والأوردر" },
-    "case_amazo.14": { en: "Each order gets a number. Customers can pay on delivery.", ar: "كل أوردر بياخد رقم، والدفع ممكن عند الاستلام." },
-    "case_amazo.15": { en: "Track an order", ar: "تتبع الطلب" },
-    "case_amazo.16": { en: "Check an order with its number and phone number.", ar: "تتبع الطلب برقم الأوردر ورقم الموبايل." },
-    "case_amazo.17": { en: "Driver sign-up", ar: "تسجيل المناديب" },
-    "case_amazo.18": { en: "Drivers send their details for admin review.", ar: "المندوب يبعت بياناته والأدمن يراجعها." },
-    "case_amazo.19": { en: "Admin panel", ar: "لوحة الإدارة" },
-    "case_amazo.20": { en: "Manage markets, products, areas, orders, drivers, and delivery.", ar: "إدارة الماركتات والمنتجات والمناطق والطلبات والمناديب والتوزيع." },
-    "case_amazo.21": { en: "Policies", ar: "السياسات" },
-    "case_amazo.22": { en: "Privacy policy and terms are included.", ar: "فيه سياسة خصوصية وشروط وأحكام." },
-    "case_amazo.23": { en: "Security checks:", ar: "فحوصات الأمان:" },
-    "case_amazo.24": { en: "Customers cannot see each other's orders. Tracking needs the phone number. Admin, driver, and market pages are protected on the server.", ar: "العميل مبيشوفش أوردر غيره. التتبع محتاج رقم الموبايل. صفحات الأدمن والمندوب والماركت محمية على السيرفر." },
-    "case_amazo.25": { en: "Amazo screens", ar: "صور أمازو" },
-    "case_amazo.26": { en: "Home page · desktop", ar: "الصفحة الرئيسية · ديسكتوب" },
-    "case_amazo.27": { en: "Partner markets", ar: "الماركتات الشريكة" },
-    "case_amazo.28": { en: "Cart and order", ar: "السلة والأوردر" },
-    "case_amazo.29": { en: "Order tracking", ar: "تتبع الطلب" },
-    "case_amazo.30": { en: "Driver sign-up", ar: "تسجيل المندوب" },
-    "case_amazo.31": { en: "Phone view", ar: "نسخة الموبايل" },
 
     /* ---- Case study: Z-Level ---- */
     "case_z-level.1": { en: "Case study · learning platform", ar: "دراسة حالة · منصة تعليم" },
@@ -222,19 +188,11 @@ window.SITE_CONTENT = {
 
   /* ===========================================================================
      3. PROJECTS  (the scrolling Work strip)
-     "link" is where the card goes: "#amazo" opens the case study that has
-     data-case="amazo" in index.html, and a full https:// link opens a site in a
+     "link" is where the card goes: "#z-level" opens the case study that has
+     data-case="z-level" in index.html, and a full https:// link opens a site in a
      new tab. "image" is the picture shown on the card.
      ======================================================================== */
   projects: [
-    {
-      title: { en: 'Amazo', ar: 'أمازو' },
-      sub: { en: 'Delivery shop and order system', ar: 'متجر توصيل ونظام طلبات' },
-      cta: { en: 'Open case study ↗', ar: 'افتح دراسة الحالة ↗' },
-      image: 'public/assets/amazo-home.png',
-      alt: 'Amazo online shop home page',
-      link: '#amazo',
-    },
     {
       title: { en: 'Z-Level', ar: 'Z-Level' },
       sub: { en: 'Telecom learning platform', ar: 'منصة تعليم هندسة الاتصالات' },
