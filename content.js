@@ -293,7 +293,7 @@ window.SITE_CONTENT = {
      5. LINKS used inside the page text
      ======================================================================== */
   links: {
-    zlevelLive: 'https://z-level.lovable.app/',
+    zlevelLive: 'https://tarek-hossam-telecom.github.io/',
     dentalDemo: './dental/',
   },
 };
