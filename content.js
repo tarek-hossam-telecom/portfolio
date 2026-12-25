@@ -62,7 +62,7 @@ window.SITE_CONTENT = {
     "work.2": { en: "Projects and samples", ar: "مشاريع ونماذج" },
     "work.3": { en: "Choose a card to see the details.", ar: "اختار كارت عشان تشوف التفاصيل." },
 
-    /* ---- Case study: Amazo ---- */
+    /* ---- Case study: Market Online ---- */
     "case_amazo.1": { en: "Case study · delivery and online shop", ar: "دراسة حالة · توصيل ومتجر أونلاين" },
     "case_amazo.2": { en: "— delivery shop", ar: "— متجر توصيل" },
     "case_amazo.3": { en: "A local delivery service in Kafr El-Dawwar.", ar: "خدمة توصيل محلية في كفر الدوار." },
@@ -87,7 +87,7 @@ window.SITE_CONTENT = {
     "case_amazo.22": { en: "Privacy policy and terms are included.", ar: "فيه سياسة خصوصية وشروط وأحكام." },
     "case_amazo.23": { en: "Security checks:", ar: "فحوصات الأمان:" },
     "case_amazo.24": { en: "Customers cannot see each other's orders. Tracking needs the phone number. Admin, driver, and market pages are protected on the server.", ar: "العميل مبيشوفش أوردر غيره. التتبع محتاج رقم الموبايل. صفحات الأدمن والمندوب والماركت محمية على السيرفر." },
-    "case_amazo.25": { en: "Amazo screens", ar: "صور أمازو" },
+    "case_amazo.25": { en: "Market Online screens", ar: "صور ماركت أونلاين" },
     "case_amazo.26": { en: "Home page · desktop", ar: "الصفحة الرئيسية · ديسكتوب" },
     "case_amazo.27": { en: "Partner markets", ar: "الماركتات الشريكة" },
     "case_amazo.28": { en: "Cart and order", ar: "السلة والأوردر" },
@@ -219,11 +219,11 @@ window.SITE_CONTENT = {
      ======================================================================== */
   projects: [
     {
-      title: { en: 'Amazo', ar: 'أمازو' },
+      title: { en: 'Market Online', ar: 'ماركت أونلاين' },
       sub: { en: 'Delivery shop and order system', ar: 'متجر توصيل ونظام طلبات' },
       cta: { en: 'Open case study ↗', ar: 'افتح دراسة الحالة ↗' },
       image: 'public/assets/amazo-home.png',
-      alt: 'Amazo online shop home page',
+      alt: 'Market Online shop home page',
       link: '#amazo',
     },
     {
@@ -281,3 +281,4 @@ window.SITE_CONTENT = {
     dentalDemo: './dental/',
   },
 };
+
